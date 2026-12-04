@@ -1,0 +1,7 @@
+out/
+daten.json
+auswerten.py
+s-*.html
+*.pyc
+__pycache__/
+.DS_Store
